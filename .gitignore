@@ -1,0 +1,13 @@
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+build/
+out/
+ledger_run
+test_ledger
+.vscode/
+.idea/
+.DS_Store
